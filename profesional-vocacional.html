@@ -446,33 +446,22 @@
   background: white;
 }
 
-/* IMÁGENES GRANDES DE LA ETAPA 3 */
-
-.evidencias-etapa3 > .tarjetas {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
+/* IMÁGENES DE LA ETAPA 3 */
+section.panel .tarjetas:has(.imagen-evidencia[src*="evidencia-etapa3"]) {
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
 }
 
-.evidencias-etapa3 .contenedor-imagen {
-  width: 100%;
+section.panel .tarjetas:has(.imagen-evidencia[src*="evidencia-etapa3"]) .contenedor-imagen {
   min-height: 500px;
 }
 
-.evidencias-etapa3 .imagen-evidencia {
+section.panel .tarjetas:has(.imagen-evidencia[src*="evidencia-etapa3"]) .imagen-evidencia {
   width: 100%;
-  max-height: 700px;
+  max-height: 650px;
   height: 100%;
   object-fit: contain;
 }
-
-/* Ajuste para celulares */
-@media (max-width: 760px) {
-  .evidencias-etapa3 > .tarjetas {
-    grid-template-columns: 1fr;
-  }
-} object-fit: contain;
-
   </style>
 </head>
 
@@ -1276,7 +1265,7 @@
 
       <!-- ETAPA 3 -->
 
-      <div style="margin-top:35px;" class="evidencias-etapa3">
+      <div style="margin-top:35px;">
 
         <h3>Etapa 3. Análisis ético y toma de decisiones</h3>
 
