@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -424,6 +423,45 @@
         overflow: visible;
       }
     }
+
+
+    /* IMÁGENES DE EVIDENCIAS */
+.imagen-evidencia {
+  width: 100%;
+  max-height: 450px;
+  object-fit: contain;
+  display: block;
+  margin: auto;
+  border-radius: 10px;
+  background: white;
+}
+
+.contenedor-imagen {
+  min-height: 220px;
+  padding: 12px;
+  border: 2px dashed var(--borde);
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  background: white;
+}
+
+/* IMÁGENES DE LA ETAPA 3 */
+section.panel .tarjetas:has(.imagen-evidencia[src*="evidencia-etapa3"]) {
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+section.panel .tarjetas:has(.imagen-evidencia[src*="evidencia-etapa3"]) .contenedor-imagen {
+  min-height: 500px;
+}
+
+section.panel .tarjetas:has(.imagen-evidencia[src*="evidencia-etapa3"]) .imagen-evidencia {
+  width: 100%;
+  max-height: 650px;
+  height: 100%;
+  object-fit: contain;
+}
   </style>
 </head>
 
@@ -1004,7 +1042,7 @@
 
       <!-- LO QUE PUBLICARÉ -->
 
-     
+
 
       <!-- FUENTES DE CONSULTA -->
 
@@ -1072,11 +1110,11 @@
 
       <!-- VERIFICACIÓN -->
 
-   
+
 
       <!-- CRITERIOS DE EVALUACIÓN -->
 
-    
+
 
       <!-- REFLEXIÓN PERSONAL -->
 
@@ -1117,6 +1155,175 @@
 
       <!-- CIERRE DE ACTIVIDAD -->
 
+
+    </section>
+
+    <!-- TERCERA ACTIVIDAD: IDENTIDAD PROFESIONAL, ÉTICA Y PARTICIPACIÓN UNIVERSITARIA -->
+
+    <div class="separador-actividad">
+      Identidad profesional, ética y participación universitaria
+    </div>
+
+    <section class="panel">
+
+      <h2>Identidad profesional, ética y participación universitaria</h2>
+
+      <!-- FECHA -->
+
+      <div class="dato" style="margin-bottom:20px;">
+        <strong>Fecha</strong>
+        <input
+          type="date"
+          id="fecha-tercera-actividad"
+          style="margin-top:8px; padding:10px; border:1px solid var(--borde); border-radius:8px; font:inherit; color:var(--texto);"
+        >
+      </div>
+
+      <!-- CONTEXTO -->
+
+      <h3>Contexto de la actividad</h3>
+
+      <p>
+        Fortalecer el sentido de pertenencia, la comunicación profesional
+        y la capacidad de participar en la construcción de acuerdos.
+        A partir de la situación reciente relacionada con el cambio de
+        identidad gráfica institucional y la inconformidad estudiantil,
+        analiza oportunidades para mejorar la consulta, el diálogo y
+        la convivencia.
+      </p>
+
+      <p>
+        Distingue los hechos comprobables de opiniones y versiones
+        no verificadas.
+      </p>
+
+      <!-- ETAPA 1 -->
+
+      <div style="margin-top:28px;">
+
+        <h3>Etapa 1. Análisis del contexto</h3>
+
+        <p>
+          Completa la ficha con tus propias observaciones y fuentes.
+        </p>
+
+     
+
+       <!-- EVIDENCIA ETAPA 1 -->
+<div class="caso">
+  <div class="ilustracion" aria-hidden="true">📄</div>
+
+  <div>
+    <h3>Evidencia de la etapa 1</h3>
+    <p>
+      Imagen o fotografía de la ficha de análisis del contexto.
+    </p>
+
+    <div class="contenedor-imagen">
+      <img
+        src="evidencia-etapa1.jpeg"
+        alt="Evidencia de la etapa 1: análisis del contexto"
+        class="imagen-evidencia"
+      >
+    </div>
+  </div>
+</div>
+
+      <!-- ETAPA 2 -->
+
+      <div style="margin-top:35px;">
+
+        <h3>Etapa 2. Mi identidad institucional y profesional</h3>
+
+        <p>
+          Investiga los conceptos en fuentes confiables. Define cada uno
+          con tus palabras y explica su aplicación universitaria y laboral.
+          Incluye las referencias consultadas.
+        </p>
+
+        
+
+        <!-- EVIDENCIA ETAPA 2 -->
+<div class="caso">
+  <div class="ilustracion" aria-hidden="true">📚</div>
+
+  <div>
+    <h3>Evidencia de la etapa 2</h3>
+    <p>
+      Imagen o fotografía de la investigación de los conceptos y sus referencias.
+    </p>
+
+    <div class="contenedor-imagen">
+      <img
+        src="evidencia-etapa2.jpeg"
+        alt="Evidencia de la etapa 2: identidad institucional y profesional"
+        class="imagen-evidencia"
+      >
+    </div>
+  </div>
+</div>
+
+      <!-- ETAPA 3 -->
+
+      <div style="margin-top:35px;">
+
+        <h3>Etapa 3. Análisis ético y toma de decisiones</h3>
+
+        <p>
+          A partir de lo investigado y de la situación vivida recientemente
+          en tu institución, responde de manera reflexiva y con argumentos
+          propios:
+        </p>
+
+        
+
+        <!-- ESPACIO PARA DOS IMÁGENES -->
+
+        <div style="margin-top:25px;">
+
+          <h3>Evidencias de la etapa 3</h3>
+
+          <p>
+            Espacio para colocar dos imágenes relacionadas con el análisis
+            ético y la toma de decisiones.
+          </p>
+
+          <div class="tarjetas">
+<div class="tarjetas">
+
+  <!-- IMAGEN 1 -->
+  <article class="tarjeta">
+    <strong>Imagen 1</strong>
+
+    <div class="contenedor-imagen">
+      <img
+        src="evidencia-etapa3-1.jpeg"
+        alt="Primera imagen de evidencia de la etapa 3"
+        class="imagen-evidencia"
+      >
+    </div>
+  </article>
+
+  <!-- IMAGEN 2 -->
+  <article class="tarjeta">
+    <strong>Imagen 2</strong>
+
+    <div class="contenedor-imagen">
+      <img
+        src="evidencia-etapa3-2.jpeg"
+        alt="Segunda imagen de evidencia de la etapa 3"
+        class="imagen-evidencia"
+      >
+    </div>
+  </article>
+
+</div>
+
+          </div>
+
+        </div>
+
+      </div>
 
     </section>
 
